@@ -31,7 +31,7 @@ from telebot import types
 # ══════════════════════════════════════════════════════════════════════════════
 # CONFIG
 # ══════════════════════════════════════════════════════════════════════════════
-BOT_TOKEN   = os.environ.get("BOT_TOKEN",  "9239681137:AAHf-1kMQjknBzs9IkdvKfFjBx6ki6eCj-w")
+BOT_TOKEN   = os.environ.get("BOT_TOKEN",  "9239681137:AAEXpKAEN4IqcpnMORt1H-dNrh2o59qZp-8")
 ADMIN_IDS   = [int(x) for x in os.environ.get("ADMIN_IDS", "6566026385").split(",") if x.strip().isdigit()]
 BOT_NAME    = "ZYELEO_SHOPIv5"
 OWNER_TG    = "@zyeleo"
